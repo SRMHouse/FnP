@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        font-family: 'Inter', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: 'Playfair Display', serif;
+    }
+
+    /* Smooth scrolling for the whole document */
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+
+    .animate-in {
+        animation-duration: var(--tw-enter-duration, 0.5s);
+        animation-fill-mode: both;
+        animation-timing-function: var(--tw-enter-timing, cubic-bezier(0.16, 1, 0.3, 1));
+    }
+
+    .fade-in {
+        --tw-enter-opacity: 0;
+        animation-name: enter;
+    }
+
+    .slide-in-from-bottom-4 {
+        --tw-enter-translate-y: 1rem;
+        animation-name: enter;
+    }
+
+    .slide-in-from-bottom-8 {
+        --tw-enter-translate-y: 2rem;
+        animation-name: enter;
+    }
+
+    @keyframes enter {
+        from {
+            opacity: var(--tw-enter-opacity, 1);
+            transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0) scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), var(--tw-enter-scale, 1)) rotate(var(--tw-enter-rotate, 0));
+        }
+    }
+
+    @keyframes bounce-horizontal {
+
+        0%,
+        100% {
+            transform: translateX(-25%);
+            animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+        }
+
+        50% {
+            transform: translateX(0);
+            animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+        }
+    }
+
+    .animate-bounce-horizontal {
+        animation: bounce-horizontal 1s infinite;
+    }
+
+    @keyframes progress-bar {
+        0% {
+            transform: scaleX(0);
+        }
+
+        100% {
+            transform: scaleX(1);
+        }
+    }
+
+    .animate-progress-bar {
+        animation: progress-bar 10s linear;
+    }
+}
