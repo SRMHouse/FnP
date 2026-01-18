@@ -116,7 +116,7 @@ const App = () => {
                 'Ideal for trailing plants and small ferns.'
             ],
             packaging: 'Individual kraft box + tissue (gift-ready option available).',
-            image: '/bell-hanging-planter.jpg'
+            image: '/bell-hanging-planter-new.jpg'
         },
         // PAGE 5: SKU 2
         {
@@ -184,7 +184,7 @@ const App = () => {
                 'Can be customized with ribbons or tags.'
             ],
             packaging: 'Boxed.',
-            image: '/wedding-flower-jute-basket.jpg'
+            image: '/sku5-wedding-basket-new.jpg'
         },
         // PAGE 9: SKU 6
         {
