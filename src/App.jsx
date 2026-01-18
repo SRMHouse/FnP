@@ -111,7 +111,7 @@ const App = () => {
             finish: 'Raw jute with braided jute hanger. Colour options: Natural, Dark hemp.',
             copy: 'Bell-shaped woven jute planter with a reinforced base, designed for indoor plants and natural home décor settings.',
             sellingPoints: [
-                'Strong hanger, neat finishing — ready for retail shelving.',
+                'Strong hanger, neat finishing.',
                 'Optional woven jute tag or dye-border for co-branding.',
                 'Ideal for trailing plants and small ferns.'
             ],
@@ -150,7 +150,7 @@ const App = () => {
                 'Sustainable and stylish presentation.'
             ],
             packaging: 'Flat packed.',
-            image: '/printed-jute-flower-wrap.png'
+            image: '/sku3-flower-wrap.jpg'
         },
         // PAGE 7: SKU 4
         {
@@ -167,7 +167,7 @@ const App = () => {
                 'Soft texture safe for all floor types.'
             ],
             packaging: 'Folded in polybag.',
-            image: '/planter-basket.png'
+            image: '/sku4-planter-basket.jpg'
         },
         // PAGE 8: SKU 5
         {
@@ -190,9 +190,9 @@ const App = () => {
         {
             type: 'sku',
             skuId: 'SKU 6',
-            name: 'Custom Jute Hangings',
+            name: 'Jute rope pot hanger (single)',
             dims: 'Custom lengths',
-            material: 'Jute rope / Macrame',
+            material: 'Jute',
             finish: 'Hand-knotted artisan finish.',
             copy: 'Jute rope hangings designed to hold different pots and flower plants, suitable for custom décor installations.',
             sellingPoints: [
@@ -201,9 +201,26 @@ const App = () => {
                 'Strong and durable for hanging displays.'
             ],
             packaging: 'Carded or bagged.',
-            image: '/custom-hangings.png'
+            image: '/sku6-pot-hanger.png'
         },
-        // PAGE 10: CONTACT
+        // PAGE 10: SKU 7
+        {
+            type: 'sku',
+            skuId: 'SKU 7',
+            name: 'Jute rope pot hanger (double)',
+            dims: 'Custom lengths',
+            material: 'Jute',
+            finish: 'Hand-knotted artisan finish.',
+            copy: 'Double-tier jute rope hanging designed to display multiple plants, maximizing vertical space with natural elegance.',
+            sellingPoints: [
+                'Double-tier design for extra capacity.',
+                'Artisan handcrafted quality.',
+                'Strong and durable construction.'
+            ],
+            packaging: 'Carded or bagged.',
+            image: '/sku7-pot-hanger-double.jpg'
+        },
+        // PAGE 11: CONTACT
         {
             type: 'contact',
             header: 'ORDERING & CONTACT',
@@ -215,8 +232,8 @@ const App = () => {
                 { label: 'Packaging', text: 'Kraft boxes, gift-ready, or bulk carton options.' }
             ],
             cta: {
-                title: 'Next steps for Ferns & Petals',
-                text: 'We suggest a small launch PO to test market response: recommended sample pack — 6 units (1 each of the five SKUs + 1 hero SKU) with co-branded sleeves.'
+                title: 'Next Steps',
+                text: 'We suggest a small launch PO to test market response: recommended sample pack including our key SKUs with co-branded sleeves.'
             },
             contact: {
                 name: 'Dev Fuletra',
